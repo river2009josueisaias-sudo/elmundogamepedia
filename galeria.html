@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi Galería - GamePedia</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🎮 GamePedia</h1>
+    <p>Tus juegos favoritos</p>
+  </header>
+
+  <main>
+    <a href="index.html" class="volver">← Volver a Inicio</a>
+
+    <h2>🎮 Mis juegos vistos</h2>
+    <div id="galeria-contenido" class="galeria-grid">
+      <!-- Se llenará con JavaScript -->
+    </div>
+    <button onclick="limpiarGaleria()" class="btn">🗑️ Limpiar Galería</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 EquiPedia - Creador de GamePedia</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // Cargar la galería al abrir la página
+    window.onload = cargarGaleria;
+  </script>
+</body>
+</html>
